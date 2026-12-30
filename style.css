@@ -1,0 +1,27 @@
+@font-face{font-family:Fraunces;src:url(fraunces.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Figtree;src:url(figtree-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Figtree;src:url(figtree-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Figtree;src:url(figtree-600.woff2) format("woff2");font-weight:600 800;font-display:swap}
+html{touch-action:manipulation;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:#FAF5F6;-webkit-tap-highlight-color:transparent;overscroll-behavior-y:none}
+#panne{margin:0;padding:14px 20px;background:#2B1622;color:#FFF;font:15px/1.4 Figtree,sans-serif}
+#panne[hidden]{display:none}
+a{color:#8A1B50}
+button,input,textarea{font-family:inherit}
+button{cursor:pointer}
+button:disabled{cursor:default}
+.plus .rond{transition:transform .25s cubic-bezier(.3,1.6,.5,1)}
+.plus:active .rond{transform:rotate(90deg) scale(.9)}
+@keyframes souffle{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@keyframes pop{0%{transform:scale(.7)}60%{transform:scale(1.18)}100%{transform:scale(1)}}
+@keyframes pousse{from{transform:scaleX(.15)}to{transform:none}}
+@keyframes glisse{from{transform:translateX(-70px) scale(.9)}to{transform:none}}
+@keyframes fete{from{transform:translateY(-60px) rotate(-120deg)}}
+@keyframes monte{from{transform:translateY(26px)}to{transform:none}}
+@keyframes bat{0%{transform:scale(1)}50%{transform:scale(1.12)}100%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+input::placeholder,textarea::placeholder{color:#6A5461;opacity:1}
+.jauge{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer;touch-action:pan-y}
+div:has(> .jauge:focus-visible){outline:3px solid #8A1B50;outline-offset:3px}
+:focus-visible{outline:3px solid #8A1B50;outline-offset:2px}
+input[type=time]::-webkit-calendar-picker-indicator{display:none}
